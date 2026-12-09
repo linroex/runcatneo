@@ -43,6 +43,8 @@ RunCat Neo is available for installation on the App Store.
 - Xcode 27.2+
 - Swift 6.2
 
+To build without network access (vendored dependencies), see [OFFLINE_BUILD.md](OFFLINE_BUILD.md).
+
 ## Architecture
 
 This project is built using an architecture called [LUCA](https://github.com/Kyome22/LUCA).  

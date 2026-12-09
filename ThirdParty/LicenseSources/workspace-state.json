@@ -1,0 +1,21 @@
+{
+  "object" : {
+    "artifacts" : [],
+    "dependencies" : [
+      { "packageRef" : { "identity" : "swift-async-algorithms", "kind" : "remoteSourceControl", "location" : "https://github.com/apple/swift-async-algorithms.git", "name" : "swift-async-algorithms" } }
+      ,
+      { "packageRef" : { "identity" : "swift-collections", "kind" : "remoteSourceControl", "location" : "https://github.com/apple/swift-collections.git", "name" : "swift-collections" } }
+      ,
+      { "packageRef" : { "identity" : "swift-log", "kind" : "remoteSourceControl", "location" : "https://github.com/apple/swift-log.git", "name" : "swift-log" } }
+      ,
+      { "packageRef" : { "identity" : "licenselist", "kind" : "remoteSourceControl", "location" : "https://github.com/cybozu/LicenseList.git", "name" : "LicenseList" } }
+      ,
+      { "packageRef" : { "identity" : "allocatedunfairlock", "kind" : "remoteSourceControl", "location" : "https://github.com/Kyome22/AllocatedUnfairLock.git", "name" : "AllocatedUnfairLock" } }
+      ,
+      { "packageRef" : { "identity" : "devicemodel", "kind" : "remoteSourceControl", "location" : "https://github.com/Kyome22/DeviceModel.git", "name" : "DeviceModel" } }
+      ,
+      { "packageRef" : { "identity" : "systeminfokit", "kind" : "remoteSourceControl", "location" : "https://github.com/Kyome22/SystemInfoKit.git", "name" : "SystemInfoKit" } }
+    ]
+  },
+  "version" : 6
+}

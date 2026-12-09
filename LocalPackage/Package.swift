@@ -26,13 +26,15 @@ let package = Package(
             targets: ["UserInterface"]
         ),
     ],
+    // Offline build: every dependency is vendored under ../ThirdParty at the exact
+    // version that Package.resolved pinned upstream (see ThirdParty/README.md).
     dependencies: [
-        .package(url: "https://github.com/apple/swift-async-algorithms.git", exact: "1.1.7"),
-        .package(url: "https://github.com/apple/swift-log.git", exact: "1.17.2"),
-        .package(url: "https://github.com/cybozu/LicenseList.git", exact: "2.5.0"),
-        .package(url: "https://github.com/Kyome22/AllocatedUnfairLock.git", exact: "1.0.0"),
-        .package(url: "https://github.com/Kyome22/DeviceModel.git", exact: "2.0.2"),
-        .package(url: "https://github.com/Kyome22/SystemInfoKit.git", exact: "8.0.0"),
+        .package(path: "../ThirdParty/swift-async-algorithms"),
+        .package(path: "../ThirdParty/swift-log"),
+        .package(path: "../ThirdParty/LicenseList"),
+        .package(path: "../ThirdParty/AllocatedUnfairLock"),
+        .package(path: "../ThirdParty/DeviceModel"),
+        .package(path: "../ThirdParty/SystemInfoKit"),
     ],
     targets: [
         .target(

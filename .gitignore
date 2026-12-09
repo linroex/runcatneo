@@ -13,3 +13,6 @@ xcuserdata/
 # Test
 DerivedData/
 TestResults/
+
+# Offline build output
+build/
