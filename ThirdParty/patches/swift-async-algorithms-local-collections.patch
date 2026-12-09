@@ -1,0 +1,23 @@
+--- a/swift-async-algorithms/Package.swift
++++ b/swift-async-algorithms/Package.swift
+@@ -162,16 +162,7 @@
+   ]
+ )
+ 
+-if Context.environment["SWIFTCI_USE_LOCAL_DEPS"] == nil {
+-  package.dependencies += [
+-    .package(
+-      url: "https://github.com/apple/swift-collections.git",
+-      from: "1.7.0",
+-      traits: [.trait(name: "UnstableContainersPreview", condition: .when(traits: ["UnstableAsyncStreaming"]))]
+-    )
+-  ]
+-} else {
+-  package.dependencies += [
+-    .package(path: "../swift-collections")
+-  ]
+-}
++// RunCat Neo offline build: always use the vendored swift-collections (sibling directory).
++package.dependencies += [
++  .package(path: "../swift-collections")
++]
